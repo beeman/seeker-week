@@ -2,6 +2,21 @@
 
 You do not need to submit to the dApp Store during Seeker Week. You should leave with a clear publishing path.
 
+## Publishing checklist
+
+- App metadata
+  - [ ] Draft the app description.
+  - [ ] Prepare the app icon, screenshots, and preview assets.
+  - [ ] Review the Publisher Policy and Developer Agreement.
+- Publisher readiness
+  - [ ] Create or confirm the publisher account.
+  - [ ] Complete KYC or KYB.
+  - [ ] Fund the publisher wallet for fees and upload costs.
+- APK readiness
+  - [ ] Choose the APK build path for your app type.
+  - [ ] Build a release-ready APK.
+  - [ ] Sign the APK with your release key.
+
 ## App submission checklist
 
 Before submitting a new app, prepare:

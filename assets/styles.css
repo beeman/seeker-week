@@ -160,6 +160,41 @@ a:hover {
   color: rgb(248 250 252 / 76%);
 }
 
+.global-progress {
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  display: grid;
+  gap: 0.75rem;
+  margin: 0.25rem 1rem 1rem;
+  padding-top: 1rem;
+}
+
+.global-progress-head {
+  align-items: baseline;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: space-between;
+}
+
+.global-progress-head span {
+  color: var(--orange);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.global-progress-head strong {
+  color: var(--fg);
+  font-size: 0.82rem;
+}
+
+.global-progress p {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  margin: 0;
+}
+
 .nav {
   display: grid;
   gap: 0.35rem;
@@ -170,8 +205,10 @@ a:hover {
   border: 1px solid transparent;
   border-radius: 0.5rem;
   color: var(--fg);
-  display: block;
+  display: flex;
   font-weight: 750;
+  gap: 0.75rem;
+  justify-content: space-between;
   line-height: 1.2;
   padding: 0.85rem 0.9rem;
   text-decoration: none;
@@ -184,9 +221,64 @@ a:hover {
   color: var(--fg);
 }
 
+.nav-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nav-status {
+  align-self: center;
+  background: rgb(255 182 92 / 12%);
+  border: 1px solid rgb(255 182 92 / 24%);
+  border-radius: 999px;
+  color: var(--orange);
+  flex: 0 0 auto;
+  font-size: 0.7rem;
+  font-weight: 850;
+  padding: 0.22rem 0.48rem;
+  white-space: nowrap;
+}
+
+.nav-link.is-page-complete .nav-status {
+  background: rgb(119 217 143 / 12%);
+  border-color: rgb(119 217 143 / 28%);
+  color: var(--green);
+}
+
 .page {
   min-height: 100vh;
   overflow: auto;
+}
+
+.page-progress {
+  align-items: end;
+  background: rgb(17 23 34 / 76%);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 16rem);
+  margin: 1.5rem clamp(1.25rem, 5vw, 4rem) 0;
+  max-width: 54rem;
+  padding: 1rem;
+}
+
+.page-progress h2 {
+  font-size: 1.1rem;
+  letter-spacing: 0;
+  line-height: 1.2;
+  margin: 0.25rem 0 0;
+}
+
+.page-progress p {
+  color: var(--muted);
+  line-height: 1.45;
+  margin: 0.35rem 0 0;
+}
+
+.page-progress.is-complete {
+  border-color: rgb(119 217 143 / 34%);
 }
 
 .prose {
@@ -251,8 +343,26 @@ a:hover {
   max-width: 100%;
 }
 
+.prose input[type="checkbox"] {
+  accent-color: var(--green);
+  cursor: pointer;
+  height: 1rem;
+  margin: 0.25rem 0.55rem 0 -1.45rem;
+  vertical-align: top;
+  width: 1rem;
+}
+
 .prose li {
   margin: 0.35rem 0;
+}
+
+.prose li.checklist-task {
+  list-style: none;
+  padding-left: 1.45rem;
+}
+
+.prose li.checklist-task[data-complete] {
+  color: var(--muted);
 }
 
 .prose p,
@@ -304,6 +414,53 @@ a:hover {
   color: var(--fg);
 }
 
+.progress-eyebrow {
+  color: var(--orange);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.progress-meter {
+  background: rgb(255 255 255 / 8%);
+  border: 1px solid rgb(255 255 255 / 10%);
+  border-radius: 999px;
+  height: 0.58rem;
+  overflow: hidden;
+}
+
+.progress-meter span {
+  background: linear-gradient(90deg, var(--cyan), var(--green));
+  display: block;
+  height: 100%;
+  transition: width 180ms ease;
+  width: 0;
+}
+
+.reset-progress {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  color: var(--fg);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 750;
+  min-height: 2.35rem;
+  padding: 0.5rem 0.7rem;
+}
+
+.reset-progress:disabled {
+  color: rgb(154 168 187 / 62%);
+  cursor: default;
+}
+
+.reset-progress:not(:disabled):hover {
+  background: var(--panel-strong);
+  border-color: rgb(255 255 255 / 18%);
+}
+
 .loading {
   color: var(--muted);
 }
@@ -352,6 +509,14 @@ a:hover {
     display: block;
     margin-top: 1rem;
     position: static;
+  }
+
+  .page-progress {
+    display: block;
+  }
+
+  .page-progress .progress-meter {
+    margin-top: 1rem;
   }
 
   .nav {

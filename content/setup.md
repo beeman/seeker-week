@@ -2,6 +2,22 @@
 
 Start here before choosing a build track. The fastest workshop progress comes from proving your Android run loop early.
 
+## Setup checklist
+
+- Baseline tools
+  - [ ] Install Android Studio or an Android SDK.
+  - [ ] Install Git.
+  - [ ] Install Node.js if you are building with JavaScript or TypeScript.
+  - [ ] Install your framework toolchain.
+- Android run loop
+  - [ ] Run `adb version`.
+  - [ ] Create or start an Android emulator.
+  - [ ] Run `adb devices` and confirm a device or emulator appears.
+- Wallet test loop
+  - [ ] Install `mock-mwa-wallet` or another MWA-compatible wallet.
+  - [ ] Open your app on Android.
+  - [ ] Connect a wallet and show the selected account.
+
 ## Baseline tools
 
 - Android Studio or an Android SDK install.

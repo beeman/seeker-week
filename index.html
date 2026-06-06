@@ -12,7 +12,7 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/github-dark.min.css"
     />
-    <link rel="stylesheet" href="assets/styles.css?v=20260605-content" />
+    <link rel="stylesheet" href="assets/styles.css?v=20260606-progress" />
   </head>
   <body>
     <div class="app">
@@ -29,6 +29,17 @@
           Pages
         </button>
         <nav class="nav" aria-label="Workshop pages" data-nav></nav>
+        <section class="global-progress" data-global-progress hidden>
+          <div class="global-progress-head">
+            <span>Progress</span>
+            <strong data-global-progress-label>0/0 tasks done</strong>
+          </div>
+          <div class="progress-meter" aria-hidden="true">
+            <span data-global-progress-bar></span>
+          </div>
+          <p data-global-progress-meta>0/0 pages complete</p>
+          <button class="reset-progress" type="button" data-reset-progress>Reset progress</button>
+        </section>
       </aside>
 
       <main class="page" data-page>
@@ -55,6 +66,24 @@
             </a>
           </span>
         </header>
+        <section class="page-progress" data-page-progress hidden>
+          <div>
+            <span class="progress-eyebrow">Page progress</span>
+            <h2 data-page-progress-title>Progress</h2>
+            <p data-page-progress-count>0/0 tasks done</p>
+          </div>
+          <div
+            class="progress-meter"
+            role="progressbar"
+            aria-label="Page progress"
+            aria-valuemax="100"
+            aria-valuemin="0"
+            aria-valuenow="0"
+            data-page-progress-meter
+          >
+            <span data-page-progress-bar></span>
+          </div>
+        </section>
         <article class="prose" data-content></article>
       </main>
     </div>
@@ -62,6 +91,6 @@
     <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/highlight.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
-    <script src="assets/app.js?v=20260605-content"></script>
+    <script src="assets/app.js?v=20260606-progress"></script>
   </body>
 </html>

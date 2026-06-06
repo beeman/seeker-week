@@ -2,6 +2,20 @@
 
 Pick one track for the week. You can switch, but switching after Wednesday should be treated as a scope cut.
 
+## Track checklist
+
+- Choose the path
+  - [ ] Pick Android Native, Expo / React Native, Mobile Web / PWA, or Seeker Feature Spike.
+  - [ ] Write the Friday proof for that track in your repo.
+  - [ ] Identify the first command that proves the app runs on Android.
+- Scope the demo
+  - [ ] Define one core user loop.
+  - [ ] Keep a demo script in the repo.
+  - [ ] Name the risky integration that could block Friday.
+- Protect the fallback
+  - [ ] Prefer devnet until a mainnet action is necessary.
+  - [ ] Record a fallback demo video if the app depends on live network conditions.
+
 ## Android Native
 
 Use this track if you are comfortable with Kotlin, Android Studio, and platform APIs.
