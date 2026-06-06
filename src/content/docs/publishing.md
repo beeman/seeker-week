@@ -1,4 +1,7 @@
-# Publishing
+---
+description: Turn a demo into a signed APK and dApp Store submission path.
+title: Publishing
+---
 
 You do not need to submit to the dApp Store during Seeker Week. You should leave with a clear publishing path.
 

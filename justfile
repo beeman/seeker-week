@@ -1,19 +1,19 @@
 host := "127.0.0.1"
-port := "4173"
+port := "4321"
 
 # List available recipes
 default:
     @just --list
 
-# Explain the static-site build step
+# Build the Astro site
 build:
-    @echo "No build step: GitHub Pages serves the repo root directly."
+    bun run build
 
 # Run static checks
 check:
-    node --check assets/app.js
+    bun run build
     git diff --check
 
-# Run the local static dev server
+# Run the local Astro dev server
 dev:
-    python3 -u -m http.server {{port}} --bind {{host}}
+    bun run dev -- --host {{host}} --port {{port}}

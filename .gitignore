@@ -1,1 +1,22 @@
+# build output
+dist/
+
+# dependencies
+node_modules/
+
+# environment variables
+.env
+.env.production
+
+# generated types
+.astro/
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# macOS-specific files
+.DS_Store
+
 /tmp

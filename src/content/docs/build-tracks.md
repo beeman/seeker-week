@@ -1,4 +1,7 @@
-# Build Tracks
+---
+description: Pick the workshop path that matches your app and Friday demo.
+title: Build Tracks
+---
 
 Pick one track for the week. You can switch, but switching after Wednesday should be treated as a scope cut.
 

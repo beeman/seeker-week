@@ -1,4 +1,7 @@
-# Resources
+---
+description: Official docs, SDKs, support channels, and publishing links.
+title: Resources
+---
 
 ## Official Solana Mobile
 

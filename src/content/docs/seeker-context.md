@@ -1,4 +1,7 @@
-# Seeker Context
+---
+description: Longer context for building on Solana Mobile Seeker.
+title: Seeker Context
+---
 
 Seeker is Solana Mobile's flagship Android device. You do not need a Seeker in hand to build for it; testing on a regular Android device or emulator is enough for most workshop prototypes.
 

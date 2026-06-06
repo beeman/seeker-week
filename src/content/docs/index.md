@@ -1,4 +1,7 @@
-# Start Here
+---
+description: Workshop overview, daily flow, and the fastest way to get oriented.
+title: Seeker Week
+---
 
 Welcome to **Seeker Week**, the IslandDAO v4 workshop for builders making mobile-first Solana apps for Seeker.
 

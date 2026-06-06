@@ -1,4 +1,7 @@
-# Setup
+---
+description: Environment checks and starter commands for mobile builders.
+title: Setup
+---
 
 Start here before choosing a build track. The fastest workshop progress comes from proving your Android run loop early.
 
@@ -69,10 +72,10 @@ type WalletCheck = {
 };
 ```
 
-## Markdown site editing
+## Workshop site editing
 
-This workshop site is static. To add a page:
+This workshop site is built with Astro and Starlight. To add a page:
 
-1. Create a Markdown file in `content/`.
-2. Add the file to the `pages` list in `assets/app.js`.
-3. Push or merge into the configured GitHub Pages source branch.
+1. Create a Markdown file in `src/content/docs/`.
+2. Add the page to the `sidebar` list in `astro.config.mjs`.
+3. Push or merge into `main` to deploy through GitHub Actions.

@@ -1,4 +1,7 @@
-# Schedule
+---
+description: The June 15-19 workshop rhythm and daily themes.
+title: Schedule
+---
 
 The week is designed around short briefings, focused build time, and daily demo checkpoints. The exact room timing can move with IslandDAO, but the workshop shape should stay stable.
 
